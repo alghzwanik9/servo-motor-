@@ -14,8 +14,8 @@ This project simulates an **Arduino Uno** circuit controlling **4 Micro Servo Mo
 ![Circuit Diagram](Bodacious%20Sango.png)
 
 ### Interactive Simulation
-You can view and test the live interactive simulation directly on Tinkercad:  
-👉 **[Open Tinkercad Simulation](https://www.tinkercad.com/things/obf9c8Y5niV)**
+You can view and test the live interactive simulation directly on Wokwi:  
+👉 **[Open Wokwi Simulation](https://wokwi.com/projects/471350043025907713)**
 
 ### Components Used
 * **Arduino Uno R3**
@@ -69,14 +69,15 @@ void loop() {
 ## 🇸🇦 الوصف بالعربية
 
 ### نظرة عامة
-محاكاة لدائرة إلكترونية باستخدام **Arduino Uno** للتحكم في **4 محركات سيرفو صغيرة (Micro Servo Motors)** تم تصميمها واختبارها عبر منصة ثينكركاد (Tinkercad).
+محاكاة لدائرة إلكترونية باستخدام **Arduino Uno** للتحكم في **4 محركات سيرفو صغيرة (Micro Servo Motors)** تم تصميمها واختبارها عبر منصة ووكوي (Wokwi).
 
 ### مخطط الدائرة
 ![مخطط الدائرة](Bodacious%20Sango.png)
 
 ### المحاكاة التفاعلية
-يمكنك معاينة واختبار المحاكاة المباشرة والتفاعلية مباشرة على ثينكركاد:  
-👉 **[فتح المحاكاة على Tinkercad](https://www.tinkercad.com/things/obf9c8Y5niV)**
+يمكنك معاينة واختبار المحاكاة المباشرة والتفاعلية مباشرة على Wokwi:  
+👉 **[فتح المحاكاة على Wokwi](https://wokwi.com/projects/471350043025907713)**
+
 
 ### المكونات المستخدمة
 * **لوحة أردوينو أونو (Arduino Uno R3)**
