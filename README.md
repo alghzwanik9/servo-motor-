@@ -8,10 +8,10 @@
 ## 🇬🇧 English Description
 
 ### Overview
-This project simulates an **Arduino Uno** circuit controlling **4 Micro Servo Motors** configured and tested using Tinkercad.
+This project simulates an **Arduino Uno** circuit controlling **4 Micro Servo Motors** configured and tested using Wokwi.
 
 ### Circuit Preview
-![Circuit Diagram](Bodacious%20Sango.png)
+![Circuit Diagram](wokwi_circuit.png)
 
 ### Interactive Simulation
 You can view and test the live interactive simulation directly on Wokwi:  
@@ -72,7 +72,7 @@ void loop() {
 محاكاة لدائرة إلكترونية باستخدام **Arduino Uno** للتحكم في **4 محركات سيرفو صغيرة (Micro Servo Motors)** تم تصميمها واختبارها عبر منصة ووكوي (Wokwi).
 
 ### مخطط الدائرة
-![مخطط الدائرة](Bodacious%20Sango.png)
+![مخطط الدائرة](wokwi_circuit.png)
 
 ### المحاكاة التفاعلية
 يمكنك معاينة واختبار المحاكاة المباشرة والتفاعلية مباشرة على Wokwi:  
